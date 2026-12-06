@@ -1,16 +1,172 @@
+
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
 
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+    <div class="container">
+        
+        <!-- Page Heading -->
+        <div class="block-heading">
+            <h2>Shopping cart</h2>
+            <p>
+                The customer is very important, the customer will
+                be followed by the customer. Now, as an urn, I have
+                no right to be in possession of property.
+            </p>
+        </div>
+
+        <div class="row">
+
+            <!-- Products Section -->
+            <div class="col-lg-8">
+
+                <!-- Product 1 -->
+                <div class="product">
+                    <div class="row align-items-center">
+                        
+                        <div class="col-md-4">
+                            <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=300"
+                                 class="img-fluid" alt="Smartphone">
+                        </div>
+
+                        <div class="col-md-8">
+                            <div class="row align-items-center">
+                                <div class="col-md-5">
+                                    <a href="#">I am very sorry</a>
+                                    <p>Display: 5 inches<br>
+                                    RAM: 4GB<br>
+                                    Memory: 32GB</p>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>Quantity:</label>
+                                    <input type="number" class="form-control"
+                                           value="0" min="0">
+                                </div>
+
+                                <div class="col-md-3">
+                                    <h5>$120</h5>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product">
+                    <div class="row align-items-center">
+
+                        <div class="col-md-4">
+                            <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=300"
+                                 class="img-fluid" alt="Smartphone">
+                        </div>
+
+                        <div class="col-md-8">
+                            <div class="row align-items-center">
+                                <div class="col-md-5">
+                                    <a href="#">I am very sorry</a>
+                                    <p>Display: 5 inches<br>
+                                    RAM: 4GB<br>
+                                    Memory: 32GB</p>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>Quantity:</label>
+                                    <input type="number" class="form-control"
+                                           value="1" min="0">
+                                </div>
+
+                                <div class="col-md-3">
+                                    <h5>$120</h5>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product">
+                    <div class="row align-items-center">
+
+                        <div class="col-md-4">
+                            <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=300"
+                                 class="img-fluid" alt="Smartphone">
+                        </div>
+
+                        <div class="col-md-8">
+                            <div class="row align-items-center">
+                                <div class="col-md-5">
+                                    <a href="#">I am very sorry</a>
+                                    <p>Display: 5 inches<br>
+                                    RAM: 4GB<br>
+                                    Memory: 32GB</p>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label>Quantity:</label>
+                                    <input type="number" class="form-control"
+                                           value="1" min="0">
+                                </div>
+
+                                <div class="col-md-3">
+                                    <h5>$120</h5>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Summary Section -->
+            <div class="col-lg-4">
+                <div class="summary">
+
+                    <h3>Summary</h3>
+
+                    <div class="summary-item">
+                        <span>Subtotal</span>
+                        <span>$360</span>
+                    </div>
+
+                    <div class="summary-item">
+                        <span>Discount</span>
+                        <span>$0</span>
+                    </div>
+
+                    <div class="summary-item">
+                        <span>Shipping</span>
+                        <span>$0</span>
+                    </div>
+
+                    <div class="summary-item">
+                        <span>Total</span>
+                        <span>$360</span>
+                    </div>
+
+                    <button class="btn btn-primary btn-block">
+                        Checkout
+                    </button>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
 
 </body>
-
 </html>
